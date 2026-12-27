@@ -569,9 +569,11 @@ def tara(kuru=False):
     adaylar, arizali = [], []
     for ad, haberler, hata in sonuclar:
         if hata:
-            durum["ariza"][ad] = durum["ariza"].get(ad, 0) + 1
+            onceki = durum["ariza"].get(ad, 0)
+            # Eşikten sonra sayma: bozuk bir site her taramada boşuna kayıt oluşturmasın.
+            durum["ariza"][ad] = min(onceki + 1, ARIZA_ESIGI)
             print(f"OKUNAMADI {ad}: {hata}", file=sys.stderr)
-            if durum["ariza"][ad] == ARIZA_ESIGI:
+            if onceki == ARIZA_ESIGI - 1:
                 arizali.append(ad)
             continue
         durum["ariza"].pop(ad, None)
