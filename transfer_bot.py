@@ -764,9 +764,9 @@ def etiket(takim):
 
 
 def tweet_metni(isim, takim, eski=""):
-    """'Romelu Lukaku → Fenerbahçe' ve altında takım etiketi."""
+    """'🆕 Romelu Lukaku → Fenerbahçe' ve altında takım etiketi."""
     etiketler = [etiket(t) for t in (takim, eski) if t]
-    return f"{isim or '[isim]'} → {takim or '[takım]'}\n\n{' '.join(etiketler)}"
+    return f"🆕 {isim or '[isim]'} → {takim or '[takım]'}\n\n{' '.join(etiketler)}"
 
 
 def mesaj_yolla(h):
