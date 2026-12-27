@@ -1,0 +1,50 @@
+name: Transfer taraması
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: "Ne yapsın?"
+        type: choice
+        default: tara
+        options: [tara, test, kontrol]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tarama
+  cancel-in-progress: false
+
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Tara
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MOD: ${{ inputs.mod || 'tara' }}
+        run: |
+          case "$MOD" in
+            test)    python3 transfer_bot.py --test ;;
+            kontrol) python3 transfer_bot.py --kontrol ;;
+            *)       python3 transfer_bot.py ;;
+          esac
+
+      - name: Hafızayı kaydet
+        if: always()
+        run: |
+          [ -f durum.json ] || exit 0
+          git config user.name "transfer-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add durum.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Hafıza güncellendi"
+          git pull -q --rebase && git push -q
