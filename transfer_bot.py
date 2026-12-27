@@ -763,10 +763,12 @@ def etiket(takim):
     return "#" + re.sub(r"[^\w]", "", takim)
 
 
-def tweet_metni(isim, takim, eski=""):
-    """'🆕 Romelu Lukaku → Fenerbahçe' ve altında takım etiketi."""
+def tweet_metni(kaynak, isim, takim, eski=""):
+    """'🆕 Romelu Lukaku → Fenerbahçe (Foot Mercato)' ve altında takım etiketi."""
+    # Kaynak adı adres gibi görünürse X onu linke çevirir.
+    kaynak = re.sub(r"\.(it|com|net)\b", "", kaynak)
     etiketler = [etiket(t) for t in (takim, eski) if t]
-    return f"🆕 {isim or '[isim]'} → {takim or '[takım]'}\n\n{' '.join(etiketler)}"
+    return f"🆕 {isim or '[isim]'} → {takim or '[takım]'} ({kaynak})\n\n{' '.join(etiketler)}"
 
 
 def mesaj_yolla(h):
@@ -780,7 +782,7 @@ def mesaj_yolla(h):
         satirlar.append("🔁 Aynı isim şurada da geçti: " + e(", ".join(h["benzer"])))
     if uyari:
         satirlar.append("⚠️ " + e(uyari))
-    satirlar.append(f"<pre>{e(tweet_metni(*secenekler[0]))}</pre>")
+    satirlar.append(f"<pre>{e(tweet_metni(h["kaynak"], *secenekler[0]))}</pre>")
     dugmeler = []
     for isim, takim, eski in secenekler:
         if len(secenekler) > 1:
@@ -788,7 +790,7 @@ def mesaj_yolla(h):
         else:
             yazi = "🐦 Tweet at" if isim and takim else "✏️ Tamamla ve tweet at"
         dugmeler.append([{"text": yazi, "url": "https://x.com/intent/post?text="
-                          + urllib.parse.quote(tweet_metni(isim, takim, eski))}])
+                          + urllib.parse.quote(tweet_metni(h["kaynak"], isim, takim, eski))}])
     dugmeler.append([{"text": "📰 Habere git", "url": h["link"]}])
     if h["bayrak"] != "🇹🇷":
         metin = f"{h['baslik']}\n\n{h['ozet']}".strip()
@@ -893,7 +895,7 @@ def tara(kuru=False):
             h["benzer"] = benzerleri_bul(h, durum["gecmis"], an)
             if kuru:
                 print("-" * 60, f"{h['bayrak']} {h['baslik']}", h["link"],
-                      *(tweet_metni(*x) for x in tweet_secenekleri(h)[0]), sep="\n")
+                      *(tweet_metni(h["kaynak"], *x) for x in tweet_secenekleri(h)[0]), sep="\n")
             else:
                 try:
                     mesaj_yolla(h)
