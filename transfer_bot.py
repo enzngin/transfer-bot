@@ -57,6 +57,27 @@ KAYNAKLAR = [
     ("Ajansspor", "🇹🇷", "https://ajansspor.com/rss"),
     ("A Spor", "🇹🇷", "https://www.aspor.com.tr/rss/futbol.xml"),
     ("Hürriyet", "🇹🇷", "https://www.hurriyet.com.tr/rss/spor"),
+    ("NTV Spor", "🇹🇷", "https://www.ntvspor.net/rss/kategori/futbol"),
+    ("Habertürk", "🇹🇷", "https://www.haberturk.com/rss/spor.xml"),
+    ("Corriere dello Sport", "🇮🇹", "https://www.corrieredellosport.it/rss/calcio"),
+    ("Tuttosport", "🇮🇹", "https://www.tuttosport.com/rss/calcio"),
+    ("OKDiario", "🇪🇸", "https://okdiario.com/deportes/feed"),
+    ("El Gol Digital", "🇪🇸", "https://www.elgoldigital.com/feed/"),
+    ("Top Mercato", "🇫🇷", "https://www.topmercato.com/feed"),
+    ("But! Football Club", "🇫🇷", "https://www.butfootballclub.fr/feed"),
+    ("FCBinside", "🇩🇪", "https://fcbinside.de/feed/"),
+    ("BuliNews", "🇩🇪", "https://bulinews.com/rss.xml"),
+    ("RTP Desporto", "🇵🇹", "https://www.rtp.pt/noticias/rss/desporto"),
+    ("Leonino", "🇵🇹", "https://leonino.pt/feed/"),
+    ("Al Arabiya", "🇸🇦", "https://www.alarabiya.net/feed/rss2/ar/sport.xml"),
+    ("Sky News Arabia", "🇦🇪", "https://www.skynewsarabia.com/rss/sport.xml"),
+    ("Koora Press", "🇲🇦", "https://ar.koorapress.com/feed/"),
+]
+
+# Hafızada kaynak listesi yokken (ilk sürüm) taranan siteler.
+ILK_SURUM_KAYNAKLARI = [
+    "TuttoMercatoWeb", "Calciomercato.it", "Foot Mercato", "kicker", "Sky Sports", "Football España",
+    "Fichajes.net", "zerozero", "Kooora", "Ajansspor", "A Spor", "Hürriyet",
 ]
 
 # 2026-27 Süper Lig. Desenler sadeleştirilmiş metinde aranır (küçük harf, ş->s).
@@ -121,7 +142,7 @@ ELE = re.compile(
 )
 
 EN_ESKI_SAAT = 24          # bundan eski haber yollanmaz
-ILK_CALISMA_SAAT = 6       # ilk açılışta geçmişe bu kadar bakılır
+ILK_CALISMA_SAAT = 6       # yeni eklenen sitede ilk seferde geçmişe bu kadar bakılır
 EN_COK_MESAJ = 12          # bir taramada en çok mesaj; kalanı sonraki taramaya kalır
 HAFIZA_GUN = 10            # görülen haberler bu kadar gün tutulur
 BENZER_SAAT = 48           # "şu kaynak da yazdı" için geriye bakış
@@ -226,7 +247,7 @@ def akisi_coz(veri):
     for oge in kok.iter():
         if yerel_ad(oge.tag) not in ("item", "entry"):
             continue
-        alan, link, yedek_link = {}, "", ""
+        alan, link, yedek_link, etiketler = {}, "", "", []
         for cocuk in oge:
             ad = yerel_ad(cocuk.tag)
             if ad == "link":
@@ -234,6 +255,8 @@ def akisi_coz(veri):
                 link = link or (cocuk.text or "").strip()
                 if cocuk.get("rel", "alternate") == "alternate":
                     yedek_link = yedek_link or cocuk.get("href", "").strip()
+            elif ad == "category":
+                etiketler.append(cocuk.text or cocuk.get("term", ""))
             elif ad not in alan and cocuk.text:
                 alan[ad] = cocuk.text
         link = link or yedek_link
@@ -245,6 +268,7 @@ def akisi_coz(veri):
         haberler.append({
             "baslik": baslik,
             "ozet": duz_metin(alan.get("description") or alan.get("summary"))[:600],
+            "etiketler": duz_metin(" , ".join(etiketler))[:500],
             "link": link,
             "tarih": tarih_oku(alan.get("pubdate") or alan.get("published")
                                or alan.get("updated") or alan.get("date")),
@@ -255,7 +279,12 @@ def akisi_coz(veri):
 def kaynagi_oku(kaynak):
     ad, bayrak, adres = kaynak
     try:
-        haberler = akisi_coz(indir(adres))
+        try:
+            veri = indir(adres)
+        except (OSError, ValueError):
+            time.sleep(3)  # geçici hata olabilir, bir kez daha dene
+            veri = indir(adres)
+        haberler = akisi_coz(veri)
         if not haberler:
             return ad, [], "akış boş"
         for h in haberler:
@@ -278,7 +307,10 @@ def degerlendir(haber):
         return None
     takimlar = takimlari_bul(baslik) or takimlari_bul(tamami)
     if not takimlar:
-        return None
+        # Bazı siteler takımı yalnızca etikete yazar. Uzun etiket listesi bir şey anlatmaz.
+        takimlar = takimlari_bul(sadelestir(haber.get("etiketler", "")))
+        if not 1 <= len(takimlar) <= 2:
+            return None
     # Aşama önce başlıktan okunur; özetteki yan bilgi haberi olduğundan kesin göstermesin.
     for alan in (baslik, tamami):
         for simge, ad, desen in ASAMALAR:
@@ -504,9 +536,9 @@ def durumu_oku():
         with open(DURUM_DOSYASI, encoding="utf-8") as f:
             d = json.load(f)
         return {"gorulen": dict(d["gorulen"]), "gecmis": list(d["gecmis"]),
-                "ariza": dict(d["ariza"]), "ilk": False}
+                "ariza": dict(d["ariza"]), "kaynaklar": set(d.get("kaynaklar", ILK_SURUM_KAYNAKLARI))}
     except FileNotFoundError:
-        return {"gorulen": {}, "gecmis": [], "ariza": {}, "ilk": True}
+        return {"gorulen": {}, "gecmis": [], "ariza": {}, "kaynaklar": set()}
     # Bozuk dosyada durmak, her şeyi yeniden yollamaktan iyidir; hata yukarı çıkar.
 
 
@@ -517,6 +549,7 @@ def durumu_yaz(d, an):
         "gecmis": [k for k in d["gecmis"] if datetime.fromisoformat(k["zaman"])
                    > an - timedelta(hours=BENZER_SAAT)],
         "ariza": d["ariza"],
+        "kaynaklar": sorted(d["kaynaklar"]),
     }
     gecici = DURUM_DOSYASI + ".tmp"
     with open(gecici, "w", encoding="utf-8") as f:
@@ -534,7 +567,6 @@ def tara(kuru=False):
         sonuclar = list(havuz.map(kaynagi_oku, KAYNAKLAR))
 
     adaylar, arizali = [], []
-    en_eski = an - timedelta(hours=ILK_CALISMA_SAAT if durum["ilk"] else EN_ESKI_SAAT)
     for ad, haberler, hata in sonuclar:
         if hata:
             durum["ariza"][ad] = durum["ariza"].get(ad, 0) + 1
@@ -543,13 +575,16 @@ def tara(kuru=False):
                 arizali.append(ad)
             continue
         durum["ariza"].pop(ad, None)
+        yeni_kaynak = ad not in durum["kaynaklar"]
+        durum["kaynaklar"].add(ad)
+        en_eski = an - timedelta(hours=ILK_CALISMA_SAAT if yeni_kaynak else EN_ESKI_SAAT)
         for h in haberler:
             h["kimlik"] = kimlik(h)
             if h["kimlik"] in durum["gorulen"]:
                 continue
             tarih = h["tarih"] or an
             if tarih < en_eski or tarih > an + timedelta(hours=3):
-                if durum["ilk"] and tarih < en_eski:
+                if yeni_kaynak and tarih < en_eski:
                     # İkinci taramada sınır genişler; bunlar o zaman gelmesin.
                     durum["gorulen"][h["kimlik"]] = damga
                 continue
