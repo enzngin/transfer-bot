@@ -52,7 +52,8 @@ KAYNAKLAR = [
     ("Sky Sports", "🇬🇧", "https://www.skysports.com/rss/11095"),
     ("Football España", "🇪🇸", "https://www.football-espana.net/feed"),
     ("Fichajes.net", "🇪🇸", "https://www.fichajes.net/rss.xml"),
-    ("Record", "🇵🇹", "https://www.record.pt/rss/"),
+    ("zerozero", "🇵🇹", "https://www.zerozero.pt/rss/noticias.php"),
+    ("Kooora", "🇸🇦", "https://feeds.footballco.com/kooora/feed/6p5bsxot7te8yick"),
     ("Ajansspor", "🇹🇷", "https://ajansspor.com/rss"),
     ("A Spor", "🇹🇷", "https://www.aspor.com.tr/rss/futbol.xml"),
     ("Hürriyet", "🇹🇷", "https://www.hurriyet.com.tr/rss/spor"),
@@ -60,45 +61,51 @@ KAYNAKLAR = [
 
 # 2026-27 Süper Lig. Desenler sadeleştirilmiş metinde aranır (küçük harf, ş->s).
 TAKIMLAR = {
-    "Galatasaray": r"galatasaray",
-    "Fenerbahçe": r"fenerbahce|\bfener\b",
-    "Beşiktaş": r"besiktas",
-    "Trabzonspor": r"trabzonspor",
-    "Başakşehir": r"basaksehir",
-    "Kasımpaşa": r"kasimpasa",
-    "Eyüpspor": r"eyupspor",
-    "Samsunspor": r"samsunspor",
-    "Göztepe": r"goztepe",
-    "Konyaspor": r"konyaspor",
-    "Kocaelispor": r"kocaelispor",
-    "Alanyaspor": r"alanyaspor",
-    "Rizespor": r"rizespor",
-    "Gaziantep FK": r"gaziantep f\.?k|gaziantepspor",
-    "Gençlerbirliği": r"genclerbirligi",
-    "Erzurumspor": r"erzurumspor",
-    "Amed SFK": r"\bamed s\.?f\.?k|amedspor|amed sportif",
-    "Çorum FK": r"corum f\.?k|corumspor",
+    "Galatasaray": r"galatasaray|[غج]ا?لا?ط[ةه]? ?سراي|[غج]الاتا ?سراي",
+    "Fenerbahçe": r"fenerbahce|\bfener\b|فنا?ربا?[خهح]ت?ش",
+    "Beşiktaş": r"besiktas|بي?شي?كتاش",
+    "Trabzonspor": r"trabzonspor|[طت]را?بزون ?سبور",
+    "Başakşehir": r"basaksehir|باشا?ك ?شهير",
+    "Kasımpaşa": r"kasimpasa|قاسم ?باشا",
+    "Eyüpspor": r"eyupspor|ايوب ?سبور",
+    "Samsunspor": r"samsunspor|سامسون ?سبور",
+    "Göztepe": r"goztepe|[غج]وزتيبي",
+    "Konyaspor": r"konyaspor|قوني[اة] ?سبور",
+    "Kocaelispor": r"kocaelispor|كوجا ?ايلي",
+    "Alanyaspor": r"alanyaspor|الاني[اة] ?سبور",
+    "Rizespor": r"rizespor|ريز[اهة] ?سبور",
+    "Gaziantep FK": r"gaziantep f\.?k|gaziantepspor|غازي ?عنتاب",
+    "Gençlerbirliği": r"genclerbirligi|[غج]ي?نتشلر",
+    "Erzurumspor": r"erzurumspor|ار[ضز]روم ?سبور",
+    "Amed SFK": r"\bamed s\.?f\.?k|amedspor|amed sportif|\bامد ?سبور",
+    "Çorum FK": r"corum f\.?k|corumspor|تشوروم",
 }
 
 # Aşamalar, en kesinden en belirsize. İlk tutan kazanır.
 ASAMALAR = [
     ("✅", "RESMÎ", r"\bufficiale\b|\bcomunicato ufficiale\b|\bes oficial\b|\be oficial\b"
                     r"|\boficial:|\bofficiel\b|\boffiziell\b|\bofficial:|\bresmen\b|\bkap'a\b"
-                    r"|\bresmi aciklama|\bimzayi atti|\bimzaladi"),
+                    r"|\bresmi aciklama|\bimzayi atti|\bimzaladi"
+                    r"|رسميا\b|يعلن (?:تعاقده|التعاقد|ضم)"),
     ("🟢", "ANLAŞMA", r"\baccordo\b|\bacuerdo\b|\bacordo\b|\baccord\b|\beinigung\b|\beinig\b"
                       r"|\bagree(?:d|ment)?\b|\bhere we go\b|\bvisite mediche\b|\bvisite medicale\b"
-                      r"|\bmedizincheck\b|\bmedical\b|\banlasma|\banlasti|\bsaglik kontrol"),
-    ("🟡", "GÖRÜŞME", r"\btrattativ|\bofferta\b|\bofferte\b|\bproposta\b|\bcontatti\b|\bnegoci"
+                      r"|\bmedizincheck\b|\bmedical\b|\banlasma|\banlasti|\bsaglik kontrol"
+                      # "الاتفاق" bir Suudi kulübü olduğu için yalnızca eksiz hali aranır.
+                      r"|\bاتفاق\b|\bاتفقا?\b|يحسم (?:صفقة|التعاقد)|(?:الفحص|الكشف) الطبي"),
+    ("🟡", "GÖRÜŞME", r"\btrattativ|\bofferta\b|\bofferte\b|\bproposta\b|\bcontatti\b|\bnego[ct][ei]"
                       r"|\boferta\b|\boffre\b|\bdiscussion|\bcontacts?\b|\bangebot\b|\bverhandl"
                       r"|\bgesprach|\btalks?\b|\bbid\b|\boffer(?:s|ed)?\b|\bgorusme|\bteklif"
-                      r"|\btemas\b|\bmasaya\b|\bpazarlik"),
+                      r"|\btemas\b|\bmasaya\b|\bpazarlik"
+                      r"|مفاوض|تفاوض|يفاوض|\b[بل]?عرضا?\b|\bالعرض\b|محادثات"),
     ("⚪", "İDDİA", r"\bcalciomercato\b|\bmercato\b|\btrasferiment|\bprestito\b|\bcessione\b"
                     r"|\bnel mirino\b|\binteress|\bobiettivo\b|\bacquist|\bfichaj|\bcesion\b"
                     r"|\bcedid|\btraspaso|\btransferenc|\bemprest|\breforco|\bcobica|\balvo\b"
                     r"|\btransf[ei]r|\bpret\b|\bpiste\b|\bconvoit|\brecrut|\brecrue|\bleih"
                     r"|\bablose|\bwechs|\bverpflicht|\binterest|\blinked\b|\btarget|\bloan\b"
                     r"|\bsigning|\bsigns?\b|\bbonservis|\bkirali|\bkadrosuna\b|\bimza\b"
-                    r"|\biddia|\btalip\b|\bistiyor\b|\bgundemin|\bayrilik\b|\bayriliyor|\btakas"),
+                    r"|\biddia|\btalip\b|\bistiyor\b|\bgundemin|\bayrilik\b|\bayriliyor|\btakas"
+                    r"|\bcontrata|\bassina|\bde saida\b|\bsair d[eo]\b|\bdeixar o\b|انتقال|صفقة|\b[بل]?ضم\b|تعاقد|اهتمام|يستهدف|اعار[ةه]|رحيل"
+                    r"|ميركاتو|مغادر[ةه]"),
 ]
 
 # Transfer olmayan ya da futbol dışı içerik. Yalnızca başlıkta aranır.
@@ -108,6 +115,8 @@ ELE = re.compile(
     r"|\bkadin(?:lar)?\b|\besports?\b"
     r"|\bhangi kanalda\b|\bne zaman,|\bmuhtemel 11|\bilk 11'?i|\bcanli anlatim"
     r"|\bdove vedere\b|\bprobabili formazioni\b|\bcompos? probables?\b|\ba quelle heure\b"
+    r"|\bbasquet|\bfutsal\b|\bandebol\b|\bhoquei\b|\bfeminin[ao]\b"
+    r"|كر[ةه] (?:السلة|الطائرة|اليد)|السيدات|القنوات الناقلة|موعد مبارا|جدول مباريات"
     r"|\blive blog\b|\bliveticker\b|\bmac ozeti|\bpuan durumu"
 )
 
@@ -135,7 +144,9 @@ def sadelestir(metin):
 
 def duz_metin(ham):
     """HTML etiketlerini ve fazla boşlukları temizler."""
-    ham = re.sub(r"(?is)<(script|style).*?</\1>", " ", ham or "")
+    # zerozero, özetlerde {TEAM_LINK|85|Ad} gibi işaretler bırakıyor; yalnızca ad kalsın.
+    ham = re.sub(r"\{[A-Z_]+\|([^{}]*)\}", lambda m: m.group(1).split("|")[-1], ham or "")
+    ham = re.sub(r"(?is)<(script|style).*?</\1>", " ", ham)
     ham = html.unescape(re.sub(r"<[^>]+>", " ", ham))
     ham = re.sub(r"<[^>]+>", " ", ham)
     return re.sub(r"\s+", " ", ham).strip()
@@ -471,13 +482,19 @@ def mesaj_yolla(h):
     if h.get("supheli"):
         satirlar.append("⚠️ Taslaktaki şu rakam haberde yok, kontrol et: " + e(", ".join(h["supheli"])))
     satirlar.append(f"<b>Tweet taslağı:</b>\n<pre>{e(tweet)}</pre>")
+    dugmeler = [[{"text": "📰 Habere git", "url": h["link"]},
+                 {"text": "𝕏'te aç", "url": "https://x.com/intent/post?text=" + urllib.parse.quote(tweet)}]]
+    if h["bayrak"] != "🇹🇷":
+        metin = f"{h['baslik']}\n\n{h['ozet']}".strip()
+        while len(urllib.parse.quote(metin)) > 1200:  # Telegram çok uzun düğme linkini reddeder
+            metin = metin[:-10]
+        ceviri = urllib.parse.quote(metin)
+        dugmeler.append([{"text": "🌐 Türkçeye çevir",
+                          "url": f"https://translate.google.com/?sl=auto&tl=tr&op=translate&text={ceviri}"}])
     telegram(
         "sendMessage", chat_id=sohbet_no(), text="\n\n".join(satirlar), parse_mode="HTML",
         link_preview_options={"is_disabled": True},
-        reply_markup={"inline_keyboard": [[
-            {"text": "📰 Habere git", "url": h["link"]},
-            {"text": "𝕏'te aç", "url": "https://x.com/intent/post?text=" + urllib.parse.quote(tweet)},
-        ]]})
+        reply_markup={"inline_keyboard": dugmeler})
 
 
 # ------------------------------------------------------------------ HAFIZA
