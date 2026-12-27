@@ -401,7 +401,7 @@ def telegram(yontem, **veri):
     istek = urllib.request.Request(
         f"https://api.telegram.org/bot{token}/{yontem}",
         data=json.dumps(veri).encode(), headers={"Content-Type": "application/json"})
-    for deneme in range(3):
+    for deneme in range(4):
         try:
             with urllib.request.urlopen(istek, timeout=30) as yanit:
                 return json.load(yanit)["result"]
@@ -410,13 +410,19 @@ def telegram(yontem, **veri):
                 bilgi = json.loads(hata.read())
             except ValueError:
                 bilgi = {}
-            if hata.code == 429 and deneme < 2:
+            if hata.code == 429 and deneme < 3:
                 time.sleep(min(int(bilgi.get("parameters", {}).get("retry_after", 5)) + 1, 60))
                 continue
             raise TelegramHatasi(gizle(f"Telegram {hata.code}: {bilgi.get('description', '')}"),
                                  hata.code) from None
-        except (urllib.error.URLError, TimeoutError) as hata:
-            # Mesaj gitmiş olabilir; tekrar denersek çift mesaj olur.
+        except urllib.error.URLError as hata:
+            # urllib bu hatayı istek tamamlanmadan verir; mesaj gitmemiştir, tekrar denenir.
+            if deneme < 3:
+                time.sleep(3 * (deneme + 1))
+                continue
+            raise TelegramHatasi(gizle(f"Telegram'a ulaşılamadı: {hata}")) from None
+        except (OSError, ValueError) as hata:
+            # İstek gitti ama cevap gelmedi; hemen tekrar denemek çift mesaj atabilir.
             raise TelegramHatasi(gizle(f"Telegram'a ulaşılamadı: {hata}")) from None
     raise TelegramHatasi("Telegram sınırı aşıldı.")
 
