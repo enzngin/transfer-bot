@@ -1,6 +1,8 @@
 {
 "ariza": {
 "Al Arabiya": 12,
+"But! Football Club": 1,
+"Fichajes.net": 1,
 "Record": 2
 },
 "gecmis": [
@@ -1931,6 +1933,19 @@
 "Trabzonspor"
 ],
 "zaman": "2026-12-28T19:15:31+00:00"
+},
+{
+"adlar": [
+"caykur",
+"erhan",
+"hekimoglu",
+"mustafa"
+],
+"kaynak": "NTV Spor",
+"takimlar": [
+"Rizespor"
+],
+"zaman": "2026-12-28T19:45:49+00:00"
 }
 ],
 "gorulen": {
@@ -2575,6 +2590,7 @@
 "a84b91ee6bbeed2b0780": "2026-12-27T13:14:43+00:00",
 "a8bd220b42d6ae5a8e28": "2026-12-27T13:44:53+00:00",
 "a8bf96b6d2e4f2522b04": "2026-12-27T13:44:53+00:00",
+"a96e8992e5ba5d27adcc": "2026-12-28T19:45:49+00:00",
 "a98b104ce379dcdf9a3d": "2026-12-27T13:44:53+00:00",
 "a98b1194c356f4d0b20e": "2026-12-27T13:44:53+00:00",
 "aa264b520d8de4e8a31d": "2026-12-28T05:50:32+00:00",
