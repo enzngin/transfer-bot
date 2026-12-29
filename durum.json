@@ -1,8 +1,8 @@
 {
 "ariza": {
 "Al Arabiya": 12,
-"But! Football Club": 2,
-"Fichajes.net": 2,
+"But! Football Club": 3,
+"Fichajes.net": 3,
 "Record": 2
 },
 "gecmis": [
@@ -2479,6 +2479,17 @@
 "Fenerbahçe"
 ],
 "zaman": "2026-12-29T10:40:43+00:00"
+},
+{
+"adlar": [
+"dalla",
+"muci"
+],
+"kaynak": "TuttoMercatoWeb",
+"takimlar": [
+"Trabzonspor"
+],
+"zaman": "2026-12-29T10:50:40+00:00"
 }
 ],
 "gorulen": {
@@ -3373,6 +3384,7 @@
 "e4ec804cf28785abcef5": "2026-12-27T13:14:43+00:00",
 "e57916224814bf8ebe1e": "2026-12-27T13:14:43+00:00",
 "e580583f7b7a596d8e8b": "2026-12-27T13:44:53+00:00",
+"e59ecc33aa4fae8888fe": "2026-12-29T10:50:40+00:00",
 "e5b6c7ec634f9d7fbb05": "2026-12-27T13:14:43+00:00",
 "e5bcd5270cf3c689782f": "2026-12-28T07:50:47+00:00",
 "e62959f13f0b4e0c0982": "2026-12-27T13:44:53+00:00",
