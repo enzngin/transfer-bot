@@ -1,31 +1,9 @@
 {
 "ariza": {
 "Al Arabiya": 12,
-"Foot Mercato": 1,
 "Record": 2
 },
 "gecmis": [
-{
-"adlar": [
-"celta",
-"lukaku",
-"romelu"
-],
-"kaynak": "El Gol Digital",
-"takimlar": [
-"Fenerbahçe"
-],
-"zaman": "2026-12-27T14:50:30+00:00"
-},
-{
-"adlar": [],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Kocaelispor",
-"Amed SFK"
-],
-"zaman": "2026-12-27T14:50:30+00:00"
-},
 {
 "adlar": [
 "eroglu",
