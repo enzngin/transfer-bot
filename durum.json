@@ -6,27 +6,6 @@
 "gecmis": [
 {
 "adlar": [
-"lukaku"
-],
-"kaynak": "zerozero",
-"takimlar": [
-"Fenerbahçe"
-],
-"zaman": "2026-12-27T13:22:17+00:00"
-},
-{
-"adlar": [
-"leao",
-"rafael"
-],
-"kaynak": "zerozero",
-"takimlar": [
-"Galatasaray"
-],
-"zaman": "2026-12-27T13:22:17+00:00"
-},
-{
-"adlar": [
 "endrick"
 ],
 "kaynak": "Ajansspor",
@@ -2428,6 +2407,14 @@
 "Trabzonspor"
 ],
 "zaman": "2026-12-29T13:15:35+00:00"
+},
+{
+"adlar": [],
+"kaynak": "Hürriyet",
+"takimlar": [
+"Fenerbahçe"
+],
+"zaman": "2026-12-29T13:25:28+00:00"
 }
 ],
 "gorulen": {
@@ -3181,6 +3168,7 @@
 "bbc82642c712110caca8": "2026-12-27T13:14:43+00:00",
 "bc17b9636016a40ae60a": "2026-12-27T13:44:53+00:00",
 "bc5ec7cfc84e15c01f8d": "2026-12-27T13:44:53+00:00",
+"bc93826944c97bbac5ca": "2026-12-29T13:25:28+00:00",
 "bd388505c9dad073152e": "2026-12-27T13:44:53+00:00",
 "bd503bc6953ab80ea16c": "2026-12-28T15:15:32+00:00",
 "bd5c2d5fb6df514d61d4": "2026-12-27T13:44:53+00:00",
