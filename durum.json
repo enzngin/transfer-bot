@@ -6,138 +6,6 @@
 "gecmis": [
 {
 "adlar": [
-"rrahmani-politano"
-],
-"kaynak": "Corriere dello Sport",
-"takimlar": [
-"Beşiktaş"
-],
-"zaman": "2026-12-27T13:44:53+00:00"
-},
-{
-"adlar": [
-"boey"
-],
-"kaynak": "BuliNews",
-"takimlar": [
-"Galatasaray"
-],
-"zaman": "2026-12-27T13:44:53+00:00"
-},
-{
-"adlar": [
-"greenwood"
-],
-"kaynak": "But! Football Club",
-"takimlar": [
-"Fenerbahçe"
-],
-"zaman": "2026-12-27T13:44:53+00:00"
-},
-{
-"adlar": [
-"angebot",
-"boey",
-"millionenverlust"
-],
-"kaynak": "FCBinside",
-"takimlar": [
-"Galatasaray"
-],
-"zaman": "2026-12-27T13:44:53+00:00"
-},
-{
-"adlar": [
-"lang"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Galatasaray"
-],
-"zaman": "2026-12-27T13:44:53+00:00"
-},
-{
-"adlar": [
-"gabriel",
-"para",
-"sara"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Galatasaray"
-],
-"zaman": "2026-12-27T13:44:53+00:00"
-},
-{
-"adlar": [
-"musaba"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Fenerbahçe"
-],
-"zaman": "2026-12-27T13:44:53+00:00"
-},
-{
-"adlar": [
-"daha",
-"yonetim"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Göztepe"
-],
-"zaman": "2026-12-27T13:44:53+00:00"
-},
-{
-"adlar": [
-"gorusme",
-"mithat",
-"pala"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Fenerbahçe",
-"Beşiktaş",
-"Trabzonspor"
-],
-"zaman": "2026-12-27T13:44:53+00:00"
-},
-{
-"adlar": [
-"kabul",
-"politano"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Beşiktaş"
-],
-"zaman": "2026-12-27T13:44:53+00:00"
-},
-{
-"adlar": [
-"emery",
-"garnacho"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Galatasaray"
-],
-"zaman": "2026-12-27T13:44:53+00:00"
-},
-{
-"adlar": [
-"yildirim",
-"yuksel"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Trabzonspor"
-],
-"zaman": "2026-12-27T13:44:53+00:00"
-},
-{
-"adlar": [
 "dogan",
 "ertugrul",
 "richarlison"
@@ -2406,6 +2274,16 @@
 "Alanyaspor"
 ],
 "zaman": "2026-12-29T13:30:45+00:00"
+},
+{
+"adlar": [
+"dejavu"
+],
+"kaynak": "NTV Spor",
+"takimlar": [
+"Galatasaray"
+],
+"zaman": "2026-12-29T13:45:35+00:00"
 }
 ],
 "gorulen": {
@@ -2657,6 +2535,7 @@
 "3e91485067ce29b3b6cd": "2026-12-29T09:55:32+00:00",
 "3ebba89f333614fce9dd": "2026-12-27T13:14:43+00:00",
 "3f158d41afcb03f46ed7": "2026-12-27T13:44:53+00:00",
+"3f30ae10dab5b975ab3f": "2026-12-29T13:45:35+00:00",
 "3f78bd42fac3f85b8e81": "2026-12-27T13:44:53+00:00",
 "3f93ddfe4ce8de31a093": "2026-12-27T13:44:53+00:00",
 "3fa2af6f3beac0f55360": "2026-12-27T13:44:53+00:00",
