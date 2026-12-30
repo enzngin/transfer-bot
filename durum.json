@@ -6,31 +6,6 @@
 "gecmis": [
 {
 "adlar": [
-"avrupa",
-"greenwood",
-"italyan",
-"mason"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Fenerbahçe"
-],
-"zaman": "2026-12-28T14:55:25+00:00"
-},
-{
-"adlar": [
-"brezilyali",
-"costa",
-"jonathan"
-],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Göztepe"
-],
-"zaman": "2026-12-28T14:55:25+00:00"
-},
-{
-"adlar": [
 "politano",
 "rrahmani"
 ],
@@ -2351,6 +2326,18 @@
 "Trabzonspor"
 ],
 "zaman": "2026-12-30T14:45:31+00:00"
+},
+{
+"adlar": [
+"brugge",
+"club",
+"schreuder"
+],
+"kaynak": "Hürriyet",
+"takimlar": [
+"Kasımpaşa"
+],
+"zaman": "2026-12-30T14:55:25+00:00"
 }
 ],
 "gorulen": {
@@ -2933,6 +2920,7 @@
 "7e66c8b580be45186535": "2026-12-28T10:10:32+00:00",
 "7e6703f4aec9d5bdd9a3": "2026-12-27T13:44:53+00:00",
 "7f118a73ac5f557b6870": "2026-12-27T13:44:53+00:00",
+"7f27563e5c59bf5901f7": "2026-12-30T14:55:25+00:00",
 "7f2d9322ae756032a80d": "2026-12-27T13:14:43+00:00",
 "7f8d084e157579c6e6af": "2026-12-27T13:44:53+00:00",
 "7f995c7cdd74f8b91764": "2026-12-27T13:44:53+00:00",
