@@ -6,21 +6,6 @@
 "gecmis": [
 {
 "adlar": [
-"direktoru",
-"giovanni",
-"manna",
-"politano",
-"rrahmani",
-"sportif"
-],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Beşiktaş"
-],
-"zaman": "2026-12-28T14:40:46+00:00"
-},
-{
-"adlar": [
 "moussa"
 ],
 "kaynak": "Habertürk",
@@ -2365,6 +2350,17 @@
 "Galatasaray"
 ],
 "zaman": "2026-12-30T14:35:27+00:00"
+},
+{
+"adlar": [
+"willock"
+],
+"kaynak": "NTV Spor",
+"takimlar": [
+"Beşiktaş",
+"Trabzonspor"
+],
+"zaman": "2026-12-30T14:45:31+00:00"
 }
 ],
 "gorulen": {
@@ -3434,6 +3430,7 @@
 "f11d8008b67ca0cb31ea": "2026-12-27T13:14:43+00:00",
 "f13eaf911f33d94c976a": "2026-12-28T12:10:33+00:00",
 "f149e598c24d4cb31a22": "2026-12-27T13:44:53+00:00",
+"f181c19e6840df170377": "2026-12-30T14:45:31+00:00",
 "f1b17d0459505c38b30c": "2026-12-27T13:44:53+00:00",
 "f1bbd469a01353fe134c": "2026-12-29T10:30:42+00:00",
 "f1d46705e10852f9461a": "2026-12-27T13:44:53+00:00",
