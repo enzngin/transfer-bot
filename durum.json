@@ -1,30 +1,10 @@
 {
 "ariza": {
 "Al Arabiya": 12,
-"But! Football Club": 1,
-"Fichajes.net": 1,
 "Record": 2,
-"Top Mercato": 5
+"Top Mercato": 6
 },
 "gecmis": [
-{
-"adlar": [],
-"kaynak": "Hürriyet",
-"takimlar": [
-"Fenerbahçe"
-],
-"zaman": "2026-12-28T09:00:56+00:00"
-},
-{
-"adlar": [
-"kislyak"
-],
-"kaynak": "Habertürk",
-"takimlar": [
-"Galatasaray"
-],
-"zaman": "2026-12-28T09:05:26+00:00"
-},
 {
 "adlar": [
 "akturkoglu",
