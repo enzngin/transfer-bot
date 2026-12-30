@@ -6,17 +6,6 @@
 "gecmis": [
 {
 "adlar": [
-"hekimoglu",
-"mustafa"
-],
-"kaynak": "Hürriyet",
-"takimlar": [
-"Rizespor"
-],
-"zaman": "2026-12-28T20:20:38+00:00"
-},
-{
-"adlar": [
 "juan"
 ],
 "kaynak": "Ajansspor",
@@ -2278,6 +2267,19 @@
 "Beşiktaş"
 ],
 "zaman": "2026-12-30T19:35:25+00:00"
+},
+{
+"adlar": [
+"adana",
+"demirspor",
+"gulay",
+"sefa"
+],
+"kaynak": "Ajansspor",
+"takimlar": [
+"Galatasaray"
+],
+"zaman": "2026-12-30T20:25:27+00:00"
 }
 ],
 "gorulen": {
@@ -3072,6 +3074,7 @@
 "a96e8992e5ba5d27adcc": "2026-12-28T19:45:49+00:00",
 "a98b104ce379dcdf9a3d": "2026-12-27T13:44:53+00:00",
 "a98b1194c356f4d0b20e": "2026-12-27T13:44:53+00:00",
+"aa0a6c6854b0ec86e532": "2026-12-30T20:25:27+00:00",
 "aa264b520d8de4e8a31d": "2026-12-28T05:50:32+00:00",
 "aa57fbbae7c3026422a8": "2026-12-27T13:44:53+00:00",
 "aaf9a69638838f2d687a": "2026-12-27T13:44:53+00:00",
