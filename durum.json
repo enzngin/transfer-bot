@@ -1,25 +1,11 @@
 {
 "ariza": {
 "Al Arabiya": 12,
-"But! Football Club": 1,
-"Fichajes.net": 1,
+"But! Football Club": 2,
+"Fichajes.net": 2,
 "Record": 2
 },
 "gecmis": [
-{
-"adlar": [
-"alper",
-"baris",
-"ingiltere",
-"temsilcisi",
-"yilmaz"
-],
-"kaynak": "Hürriyet",
-"takimlar": [
-"Galatasaray"
-],
-"zaman": "2026-12-28T16:55:28+00:00"
-},
 {
 "adlar": [
 "fransiz"
@@ -2308,6 +2294,15 @@
 "Kasımpaşa"
 ],
 "zaman": "2026-12-30T15:40:33+00:00"
+},
+{
+"adlar": [],
+"kaynak": "NTV Spor",
+"takimlar": [
+"Konyaspor",
+"Gençlerbirliği"
+],
+"zaman": "2026-12-30T16:55:44+00:00"
 }
 ],
 "gorulen": {
@@ -2650,6 +2645,7 @@
 "4738ecb01cd06699e025": "2026-12-27T13:44:53+00:00",
 "475196ed5e9eddca508a": "2026-12-27T13:44:53+00:00",
 "47703e78c69394bfcae5": "2026-12-27T13:44:53+00:00",
+"4775b2a5632bb80503a2": "2026-12-30T16:55:44+00:00",
 "47ad1528cd80501a0e23": "2026-12-30T03:55:26+00:00",
 "47f12a3ec889723916fc": "2026-12-27T13:44:53+00:00",
 "485a0cb4c0383739f126": "2026-12-27T13:44:53+00:00",
