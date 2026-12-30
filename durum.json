@@ -1,34 +1,9 @@
 {
 "ariza": {
 "Al Arabiya": 12,
-"But! Football Club": 2,
-"Fichajes.net": 2,
 "Record": 2
 },
 "gecmis": [
-{
-"adlar": [
-"fransiz"
-],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Beşiktaş"
-],
-"zaman": "2026-12-28T17:15:32+00:00"
-},
-{
-"adlar": [
-"celta",
-"iste",
-"lukaku",
-"vigo"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Fenerbahçe"
-],
-"zaman": "2026-12-28T17:15:32+00:00"
-},
 {
 "adlar": [
 "celta",
@@ -2315,6 +2290,17 @@
 "Eyüpspor"
 ],
 "zaman": "2026-12-30T17:05:36+00:00"
+},
+{
+"adlar": [
+"bjørlo",
+"morten"
+],
+"kaynak": "Ajansspor",
+"takimlar": [
+"Gençlerbirliği"
+],
+"zaman": "2026-12-30T17:15:34+00:00"
 }
 ],
 "gorulen": {
@@ -2742,6 +2728,7 @@
 "57f13e6d97cbc8dc4b10": "2026-12-27T13:44:53+00:00",
 "581db27903b4e256f143": "2026-12-27T13:44:53+00:00",
 "5828c2a759013fb175fd": "2026-12-27T13:16:33+00:00",
+"58520407da502888232e": "2026-12-30T17:15:34+00:00",
 "5895f9e604c1d58582b6": "2026-12-27T13:44:53+00:00",
 "58a89c1b26fb486cad01": "2026-12-29T08:45:31+00:00",
 "58d8ccc824d99bca7016": "2026-12-27T13:44:53+00:00",
