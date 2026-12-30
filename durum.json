@@ -1,42 +1,10 @@
 {
 "ariza": {
 "Al Arabiya": 12,
+"Leonino": 1,
 "Record": 2
 },
 "gecmis": [
-{
-"adlar": [
-"orban"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Amed SFK"
-],
-"zaman": "2026-12-28T05:45:33+00:00"
-},
-{
-"adlar": [
-"arda",
-"kontrata",
-"unyay"
-],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Galatasaray"
-],
-"zaman": "2026-12-28T05:50:32+00:00"
-},
-{
-"adlar": [
-"italya",
-"torreira"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Galatasaray"
-],
-"zaman": "2026-12-28T05:50:32+00:00"
-},
 {
 "adlar": [
 "euro"
