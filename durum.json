@@ -6,36 +6,6 @@
 "gecmis": [
 {
 "adlar": [
-"angelino"
-],
-"kaynak": "Habertürk",
-"takimlar": [
-"Galatasaray"
-],
-"zaman": "2026-12-29T08:55:25+00:00"
-},
-{
-"adlar": [
-"transferin"
-],
-"kaynak": "Habertürk",
-"takimlar": [
-"Beşiktaş"
-],
-"zaman": "2026-12-29T08:55:25+00:00"
-},
-{
-"adlar": [
-"ocak"
-],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Fenerbahçe"
-],
-"zaman": "2026-12-29T08:55:25+00:00"
-},
-{
-"adlar": [
 "buruk",
 "okan"
 ],
@@ -2243,6 +2213,17 @@
 "Beşiktaş"
 ],
 "zaman": "2026-12-31T08:50:32+00:00"
+},
+{
+"adlar": [
+"balogun"
+],
+"kaynak": "NTV Spor",
+"takimlar": [
+"Fenerbahçe",
+"Trabzonspor"
+],
+"zaman": "2026-12-31T08:55:27+00:00"
 }
 ],
 "gorulen": {
@@ -2889,6 +2870,7 @@
 "8617bc14da27ef0eb968": "2026-12-30T03:55:26+00:00",
 "863252edb79dcf958109": "2026-12-27T13:14:43+00:00",
 "863cb15d356ac08fc855": "2026-12-30T07:10:42+00:00",
+"865de59474d0fda7786e": "2026-12-31T08:55:27+00:00",
 "867e1165674fc4ca9d3b": "2026-12-28T10:50:34+00:00",
 "86886fd05bcc5dddae97": "2026-12-27T13:44:53+00:00",
 "8690aee9e8c52df458ed": "2026-12-27T13:44:53+00:00",
