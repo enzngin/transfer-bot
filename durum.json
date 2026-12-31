@@ -5,27 +5,6 @@
 },
 "gecmis": [
 {
-"adlar": [
-"yeniden"
-],
-"kaynak": "Habertürk",
-"takimlar": [
-"Fenerbahçe"
-],
-"zaman": "2026-12-29T07:10:32+00:00"
-},
-{
-"adlar": [
-"kislyak",
-"matvey"
-],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Galatasaray"
-],
-"zaman": "2026-12-29T07:10:32+00:00"
-},
-{
 "adlar": [],
 "kaynak": "Ajansspor",
 "takimlar": [
@@ -2274,6 +2253,17 @@
 "Beşiktaş"
 ],
 "zaman": "2026-12-31T07:00:59+00:00"
+},
+{
+"adlar": [
+"hadj",
+"moussa"
+],
+"kaynak": "NTV Spor",
+"takimlar": [
+"Beşiktaş"
+],
+"zaman": "2026-12-31T07:10:35+00:00"
 }
 ],
 "gorulen": {
@@ -3291,6 +3281,7 @@
 "dc9b2713373faf729cd6": "2026-12-27T13:44:53+00:00",
 "dd212837809c660ae313": "2026-12-27T13:44:53+00:00",
 "dd3c408759ec5651717e": "2026-12-28T13:00:56+00:00",
+"dd3c7a8c0e342c53dc73": "2026-12-31T07:10:35+00:00",
 "dd87b194cd453ee8d196": "2026-12-29T05:50:31+00:00",
 "ddd4c316f1bf842b760d": "2026-12-27T13:14:43+00:00",
 "de603c95a0a09be8f948": "2026-12-27T20:10:32+00:00",
