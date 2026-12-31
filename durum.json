@@ -6,28 +6,6 @@
 "gecmis": [
 {
 "adlar": [
-"hadj",
-"moussa"
-],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Beşiktaş"
-],
-"zaman": "2026-12-29T08:10:33+00:00"
-},
-{
-"adlar": [
-"besnik",
-"hasi"
-],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Amed SFK"
-],
-"zaman": "2026-12-29T08:10:33+00:00"
-},
-{
-"adlar": [
 "endrick"
 ],
 "kaynak": "Habertürk",
@@ -2263,6 +2241,19 @@
 "Fenerbahçe"
 ],
 "zaman": "2026-12-31T08:10:27+00:00"
+},
+{
+"adlar": [
+"gustavo",
+"rekor",
+"sonunda",
+"varela"
+],
+"kaynak": "NTV Spor",
+"takimlar": [
+"Fenerbahçe"
+],
+"zaman": "2026-12-31T08:15:32+00:00"
 }
 ],
 "gorulen": {
@@ -2999,6 +2990,7 @@
 "98128dbb3ba1ebe5c161": "2026-12-27T13:14:43+00:00",
 "98426608d9a830e08272": "2026-12-28T05:30:46+00:00",
 "988c2166cba9c571ed57": "2026-12-27T13:44:53+00:00",
+"98b913fa07ffeb92fa10": "2026-12-31T08:15:32+00:00",
 "98dc90d3832f8fcad132": "2026-12-27T13:14:43+00:00",
 "99048ba680fb5c581183": "2026-12-27T13:14:43+00:00",
 "99393b115e8e4580e753": "2026-12-30T06:50:33+00:00",
