@@ -6,26 +6,6 @@
 "gecmis": [
 {
 "adlar": [],
-"kaynak": "Kooora",
-"takimlar": [
-"Trabzonspor"
-],
-"zaman": "2026-12-29T13:15:35+00:00"
-},
-{
-"adlar": [
-"braga",
-"cabral",
-"ispanyol"
-],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Trabzonspor"
-],
-"zaman": "2026-12-29T13:15:35+00:00"
-},
-{
-"adlar": [],
 "kaynak": "Hürriyet",
 "takimlar": [
 "Fenerbahçe"
@@ -2418,6 +2398,16 @@
 "Trabzonspor"
 ],
 "zaman": "2026-12-31T13:10:42+00:00"
+},
+{
+"adlar": [
+"richarlison"
+],
+"kaynak": "Habertürk",
+"takimlar": [
+"Trabzonspor"
+],
+"zaman": "2026-12-31T13:20:33+00:00"
 }
 ],
 "gorulen": {
@@ -3408,6 +3398,7 @@
 "cc3b66ba15adb47362b1": "2026-12-30T08:10:34+00:00",
 "cd2b8797a703589a314e": "2026-12-30T13:20:32+00:00",
 "cd3c2cbd47a70bb88315": "2026-12-27T13:14:43+00:00",
+"cd4207900bbfbcbc871c": "2026-12-31T13:20:33+00:00",
 "cd4526e2040a536b4c7d": "2026-12-27T13:44:53+00:00",
 "cd5a3c7561d644b19ecb": "2026-12-27T13:14:43+00:00",
 "cdaaeae7e43462c80911": "2026-12-27T13:14:43+00:00",
