@@ -1,31 +1,12 @@
 {
 "ariza": {
 "Al Arabiya": 12,
+"But! Football Club": 1,
+"Fichajes.net": 1,
+"Foot Mercato": 1,
 "Record": 2
 },
 "gecmis": [
-{
-"adlar": [
-"euro",
-"juan"
-],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Göztepe"
-],
-"zaman": "2026-12-29T18:05:28+00:00"
-},
-{
-"adlar": [
-"lens",
-"thauvin"
-],
-"kaynak": "zerozero",
-"takimlar": [
-"Beşiktaş"
-],
-"zaman": "2026-12-29T18:10:31+00:00"
-},
 {
 "adlar": [
 "oosterwolde"
@@ -2252,6 +2233,17 @@
 "Fenerbahçe"
 ],
 "zaman": "2026-12-31T17:40:27+00:00"
+},
+{
+"adlar": [
+"alvyn",
+"sanches"
+],
+"kaynak": "Ajansspor",
+"takimlar": [
+"Fenerbahçe"
+],
+"zaman": "2026-12-31T18:10:34+00:00"
 }
 ],
 "gorulen": {
@@ -3091,6 +3083,7 @@
 "a6f3eca4efacc9434aa2": "2026-12-27T14:19:00+00:00",
 "a734dc5cd53230c1014a": "2026-12-29T08:30:45+00:00",
 "a7649529e7ef3d2ba7aa": "2026-12-27T13:44:53+00:00",
+"a7817eb252b7b5af9435": "2026-12-31T18:10:34+00:00",
 "a7a2630f420b49ac62b7": "2026-12-27T13:44:53+00:00",
 "a7b6de5d2c6b911715e4": "2026-12-27T13:44:53+00:00",
 "a7c8d1b1192c7bc19cb2": "2026-12-27T13:44:53+00:00",
