@@ -6,32 +6,6 @@
 "gecmis": [
 {
 "adlar": [
-"metehan",
-"mimaroglu"
-],
-"kaynak": "Habertürk",
-"takimlar": [
-"Trabzonspor",
-"Alanyaspor",
-"Gençlerbirliği"
-],
-"zaman": "2026-12-29T14:15:33+00:00"
-},
-{
-"adlar": [
-"gaziantep",
-"geceye",
-"icardi",
-"mauro"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Gaziantep FK"
-],
-"zaman": "2026-12-29T14:15:33+00:00"
-},
-{
-"adlar": [
 "asensio",
 "belozoglu",
 "emre",
@@ -2376,6 +2350,18 @@
 "Beşiktaş"
 ],
 "zaman": "2026-12-31T14:15:28+00:00"
+},
+{
+"adlar": [
+"gitmek",
+"mazraoui"
+],
+"kaynak": "Hürriyet",
+"takimlar": [
+"Galatasaray",
+"Fenerbahçe"
+],
+"zaman": "2026-12-31T14:20:29+00:00"
 }
 ],
 "gorulen": {
@@ -3473,6 +3459,7 @@
 "e3c06cc97d02f68f8f38": "2026-12-27T13:44:53+00:00",
 "e4289cacd95ed29c9855": "2026-12-27T13:14:43+00:00",
 "e43bcbefc7cf669a3da5": "2026-12-27T13:44:53+00:00",
+"e45bc9c41de5db851d1d": "2026-12-31T14:20:29+00:00",
 "e47e3c8e1d918d65eb7c": "2026-12-27T13:16:33+00:00",
 "e4da70a972aee7a21def": "2026-12-27T13:14:43+00:00",
 "e4ec804cf28785abcef5": "2026-12-27T13:14:43+00:00",
