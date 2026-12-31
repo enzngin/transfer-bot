@@ -1,43 +1,10 @@
 {
 "ariza": {
 "Al Arabiya": 12,
+"Foot Mercato": 1,
 "Record": 2
 },
 "gecmis": [
-{
-"adlar": [
-"greenwood"
-],
-"kaynak": "But! Football Club",
-"takimlar": [
-"Fenerbahçe"
-],
-"zaman": "2026-12-29T16:00:53+00:00"
-},
-{
-"adlar": [
-"metehan",
-"mimaroglu"
-],
-"kaynak": "Hürriyet",
-"takimlar": [
-"Alanyaspor"
-],
-"zaman": "2026-12-29T16:00:53+00:00"
-},
-{
-"adlar": [
-"alper",
-"baris",
-"ingiliz",
-"yilmaz"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Galatasaray"
-],
-"zaman": "2026-12-29T16:00:53+00:00"
-},
 {
 "adlar": [
 "fiebich",
@@ -2352,6 +2319,16 @@
 "Beşiktaş"
 ],
 "zaman": "2026-12-31T15:30:41+00:00"
+},
+{
+"adlar": [
+"laurentiis"
+],
+"kaynak": "Ajansspor",
+"takimlar": [
+"Fenerbahçe"
+],
+"zaman": "2026-12-31T16:05:23+00:00"
 }
 ],
 "gorulen": {
@@ -3379,6 +3356,7 @@
 "d28ea8ca72eb3d28a02b": "2026-12-27T13:44:53+00:00",
 "d2bfbfc186a4f92dfacb": "2026-12-28T13:05:43+00:00",
 "d329881febec40ebeab5": "2026-12-27T13:44:53+00:00",
+"d3eb1e38786fb9ff3378": "2026-12-31T16:05:23+00:00",
 "d3f1a14d68820fb10f06": "2026-12-28T05:40:31+00:00",
 "d3f484e1d834f72cfbb5": "2026-12-27T13:44:53+00:00",
 "d4b8db1b714c6fd8fe7c": "2026-12-27T20:30:43+00:00",
