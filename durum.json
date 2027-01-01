@@ -6,30 +6,6 @@
 "gecmis": [
 {
 "adlar": [
-"celta",
-"emre",
-"lukaku",
-"vigo"
-],
-"kaynak": "TuttoMercatoWeb",
-"takimlar": [
-"Fenerbahçe"
-],
-"zaman": "2026-12-30T07:00:54+00:00"
-},
-{
-"adlar": [
-"singo",
-"yerine"
-],
-"kaynak": "Hürriyet",
-"takimlar": [
-"Galatasaray"
-],
-"zaman": "2026-12-30T07:00:54+00:00"
-},
-{
-"adlar": [
 "greenwood",
 "kenan"
 ],
@@ -1940,6 +1916,18 @@
 "Fenerbahçe"
 ],
 "zaman": "2027-01-01T06:50:27+00:00"
+},
+{
+"adlar": [
+"gundogan",
+"ilkay",
+"italyan"
+],
+"kaynak": "Hürriyet",
+"takimlar": [
+"Galatasaray"
+],
+"zaman": "2027-01-01T07:05:23+00:00"
 }
 ],
 "gorulen": {
@@ -2984,6 +2972,7 @@
 "d256cb7c88addc197aca": "2026-12-27T13:44:53+00:00",
 "d28ea8ca72eb3d28a02b": "2026-12-27T13:44:53+00:00",
 "d2bfbfc186a4f92dfacb": "2026-12-28T13:05:43+00:00",
+"d2e7672cdc1b4d67b724": "2027-01-01T07:05:23+00:00",
 "d329881febec40ebeab5": "2026-12-27T13:44:53+00:00",
 "d3eb1e38786fb9ff3378": "2026-12-31T16:05:23+00:00",
 "d3f1a14d68820fb10f06": "2026-12-28T05:40:31+00:00",
