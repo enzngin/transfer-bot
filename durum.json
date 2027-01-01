@@ -6,17 +6,6 @@
 "gecmis": [
 {
 "adlar": [
-"carvalho",
-"vitor"
-],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Samsunspor"
-],
-"zaman": "2026-12-30T21:15:44+00:00"
-},
-{
-"adlar": [
 "bakrar",
 "celta",
 "lukaku",
@@ -1698,6 +1687,17 @@
 "Fenerbahçe"
 ],
 "zaman": "2027-01-01T21:00:49+00:00"
+},
+{
+"adlar": [
+"geceye"
+],
+"kaynak": "NTV Spor",
+"takimlar": [
+"Fenerbahçe",
+"Beşiktaş"
+],
+"zaman": "2027-01-01T21:20:26+00:00"
 }
 ],
 "gorulen": {
@@ -2791,6 +2791,7 @@
 "d256cb7c88addc197aca": "2026-12-27T13:44:53+00:00",
 "d28ea8ca72eb3d28a02b": "2026-12-27T13:44:53+00:00",
 "d29863c89ab92b509ec3": "2027-01-01T08:35:41+00:00",
+"d2a6719019cc28802396": "2027-01-01T21:20:26+00:00",
 "d2bfbfc186a4f92dfacb": "2026-12-28T13:05:43+00:00",
 "d2e7672cdc1b4d67b724": "2027-01-01T07:05:23+00:00",
 "d329881febec40ebeab5": "2026-12-27T13:44:53+00:00",
