@@ -6,18 +6,6 @@
 "gecmis": [
 {
 "adlar": [
-"calhanoglu",
-"hakan"
-],
-"kaynak": "A Spor",
-"takimlar": [
-"Galatasaray",
-"Fenerbahçe"
-],
-"zaman": "2026-12-30T12:00:56+00:00"
-},
-{
-"adlar": [
 "leao",
 "maasi",
 "rafael"
@@ -1797,6 +1785,16 @@
 "Galatasaray"
 ],
 "zaman": "2027-01-01T11:55:33+00:00"
+},
+{
+"adlar": [
+"richarlison"
+],
+"kaynak": "NTV Spor",
+"takimlar": [
+"Trabzonspor"
+],
+"zaman": "2027-01-01T12:05:23+00:00"
 }
 ],
 "gorulen": {
@@ -2899,6 +2897,7 @@
 "db8570eb063c5c0c653b": "2026-12-27T13:44:53+00:00",
 "dbd7bb25ad1a05cf5f7d": "2026-12-27T13:44:53+00:00",
 "dbf9b512cc809cbdce50": "2026-12-29T20:55:26+00:00",
+"dc32fb22f37d152dd719": "2027-01-01T12:05:23+00:00",
 "dc604edbee58c6f8dc5f": "2026-12-27T13:14:43+00:00",
 "dc9b2713373faf729cd6": "2026-12-27T13:44:53+00:00",
 "dce5e59d4cba48dc53c0": "2026-12-31T14:50:33+00:00",
