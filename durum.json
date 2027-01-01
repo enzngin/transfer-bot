@@ -1,21 +1,11 @@
 {
 "ariza": {
 "Al Arabiya": 12,
-"Foot Mercato": 1,
+"But! Football Club": 1,
+"Fichajes.net": 1,
 "Record": 2
 },
 "gecmis": [
-{
-"adlar": [
-"genc"
-],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Trabzonspor",
-"Amed SFK"
-],
-"zaman": "2026-12-30T08:50:34+00:00"
-},
 {
 "adlar": [
 "anlasmaya"
@@ -1850,6 +1840,17 @@
 "Galatasaray"
 ],
 "zaman": "2027-01-01T08:45:28+00:00"
+},
+{
+"adlar": [
+"asensio",
+"resmi"
+],
+"kaynak": "Hürriyet",
+"takimlar": [
+"Fenerbahçe"
+],
+"zaman": "2027-01-01T08:50:46+00:00"
 }
 ],
 "gorulen": {
@@ -2227,6 +2228,7 @@
 "47ad1528cd80501a0e23": "2026-12-30T03:55:26+00:00",
 "47c4e3ef6129ecfb44f8": "2026-12-31T07:30:42+00:00",
 "47f12a3ec889723916fc": "2026-12-27T13:44:53+00:00",
+"4825949d2249a794dd59": "2027-01-01T08:50:46+00:00",
 "485a0cb4c0383739f126": "2026-12-27T13:44:53+00:00",
 "4881dcdc329c6aeb3700": "2026-12-27T13:44:53+00:00",
 "49d1524580a2d080ebea": "2026-12-27T13:44:53+00:00",
