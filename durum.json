@@ -6,30 +6,6 @@
 "gecmis": [
 {
 "adlar": [
-"lang",
-"sara",
-"singo",
-"yilmaz"
-],
-"kaynak": "TuttoMercatoWeb",
-"takimlar": [
-"Galatasaray"
-],
-"zaman": "2026-12-30T08:00:58+00:00"
-},
-{
-"adlar": [
-"euro",
-"varela"
-],
-"kaynak": "Hürriyet",
-"takimlar": [
-"Fenerbahçe"
-],
-"zaman": "2026-12-30T08:00:58+00:00"
-},
-{
-"adlar": [
 "vlahovic"
 ],
 "kaynak": "Habertürk",
@@ -1851,6 +1827,19 @@
 "Beşiktaş"
 ],
 "zaman": "2027-01-01T08:00:47+00:00"
+},
+{
+"adlar": [
+"belozoglu",
+"emre",
+"enciso",
+"julio"
+],
+"kaynak": "Hürriyet",
+"takimlar": [
+"Fenerbahçe"
+],
+"zaman": "2027-01-01T08:05:22+00:00"
 }
 ],
 "gorulen": {
@@ -2590,6 +2579,7 @@
 "8f6be65cccb2005adb4f": "2026-12-27T13:14:43+00:00",
 "8fea98317fbe824efb65": "2026-12-27T13:14:43+00:00",
 "8ff5fc4aac37f89f6297": "2026-12-27T20:50:33+00:00",
+"9009e1a56feedbc507f9": "2027-01-01T08:05:22+00:00",
 "90157d307e6ca819f3dc": "2026-12-27T13:44:53+00:00",
 "9020f0dec24ad2cbf0f3": "2026-12-27T13:44:53+00:00",
 "90238710b2996fc28ab2": "2026-12-31T17:40:27+00:00",
