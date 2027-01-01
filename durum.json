@@ -1,29 +1,11 @@
 {
 "ariza": {
 "Al Arabiya": 12,
+"But! Football Club": 1,
+"Fichajes.net": 1,
 "Record": 2
 },
 "gecmis": [
-{
-"adlar": [
-"milenkovic"
-],
-"kaynak": "Habertürk",
-"takimlar": [
-"Beşiktaş"
-],
-"zaman": "2026-12-30T11:15:34+00:00"
-},
-{
-"adlar": [
-"turkcell"
-],
-"kaynak": "Habertürk",
-"takimlar": [
-"Trabzonspor"
-],
-"zaman": "2026-12-30T11:15:34+00:00"
-},
 {
 "adlar": [
 "bilal",
