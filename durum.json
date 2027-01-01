@@ -1,46 +1,11 @@
 {
 "ariza": {
 "Al Arabiya": 12,
+"But! Football Club": 1,
+"Fichajes.net": 1,
 "Record": 2
 },
 "gecmis": [
-{
-"adlar": [
-"belozoglu",
-"emre",
-"euro"
-],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Fenerbahçe"
-],
-"zaman": "2026-12-30T13:20:32+00:00"
-},
-{
-"adlar": [
-"alper",
-"baris",
-"dursun",
-"keciorengucu",
-"ozbek"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Galatasaray"
-],
-"zaman": "2026-12-30T13:20:32+00:00"
-},
-{
-"adlar": [
-"takibe"
-],
-"kaynak": "Hürriyet",
-"takimlar": [
-"Fenerbahçe",
-"Beşiktaş"
-],
-"zaman": "2026-12-30T13:25:27+00:00"
-},
 {
 "adlar": [
 "alexander",
