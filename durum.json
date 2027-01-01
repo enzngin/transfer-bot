@@ -1,20 +1,10 @@
 {
 "ariza": {
 "Al Arabiya": 12,
+"Foot Mercato": 1,
 "Record": 2
 },
 "gecmis": [
-{
-"adlar": [
-"fiorentina",
-"torreira"
-],
-"kaynak": "TuttoMercatoWeb",
-"takimlar": [
-"Galatasaray"
-],
-"zaman": "2026-12-30T08:40:42+00:00"
-},
 {
 "adlar": [
 "genc"
@@ -1850,6 +1840,16 @@
 "Amed SFK"
 ],
 "zaman": "2027-01-01T08:35:41+00:00"
+},
+{
+"adlar": [
+"lang"
+],
+"kaynak": "Ajansspor",
+"takimlar": [
+"Galatasaray"
+],
+"zaman": "2027-01-01T08:45:28+00:00"
 }
 ],
 "gorulen": {
@@ -2943,6 +2943,7 @@
 "dd3c408759ec5651717e": "2026-12-28T13:00:56+00:00",
 "dd3c7a8c0e342c53dc73": "2026-12-31T07:10:35+00:00",
 "dd87b194cd453ee8d196": "2026-12-29T05:50:31+00:00",
+"dda0b79eb6fcb79dd881": "2027-01-01T08:45:28+00:00",
 "ddd4c316f1bf842b760d": "2026-12-27T13:14:43+00:00",
 "de603c95a0a09be8f948": "2026-12-27T20:10:32+00:00",
 "dea770f37fb251c811f6": "2026-12-27T13:44:53+00:00",
