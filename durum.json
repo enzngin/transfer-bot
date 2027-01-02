@@ -6,31 +6,6 @@
 "gecmis": [
 {
 "adlar": [
-"asensio",
-"ispanyollar",
-"saracoglu",
-"sukru",
-"yuku"
-],
-"kaynak": "Hürriyet",
-"takimlar": [
-"Fenerbahçe"
-],
-"zaman": "2026-12-31T09:30:59+00:00"
-},
-{
-"adlar": [
-"jankat",
-"yilmaz"
-],
-"kaynak": "Hürriyet",
-"takimlar": [
-"Göztepe"
-],
-"zaman": "2026-12-31T09:30:59+00:00"
-},
-{
-"adlar": [
 "fernando",
 "llorente"
 ],
@@ -1806,6 +1781,19 @@
 "Kocaelispor"
 ],
 "zaman": "2027-01-02T09:30:39+00:00"
+},
+{
+"adlar": [
+"cambiaghi",
+"esposito-napoli",
+"fagioli"
+],
+"kaynak": "Tuttosport",
+"takimlar": [
+"Fenerbahçe",
+"Beşiktaş"
+],
+"zaman": "2027-01-02T09:35:20+00:00"
 }
 ],
 "gorulen": {
@@ -2717,6 +2705,7 @@
 "a430b6da7bf53ea1374f": "2026-12-29T08:25:27+00:00",
 "a46aa75bb9f90bbba779": "2026-12-27T13:44:53+00:00",
 "a494e8b95b15b7e0349e": "2027-01-01T17:40:48+00:00",
+"a49f07772b56863db514": "2027-01-02T09:35:20+00:00",
 "a4a1cd3ea65512752f56": "2026-12-28T10:20:32+00:00",
 "a4a5158b1f00bd6a2829": "2026-12-27T13:14:43+00:00",
 "a4df062cff0184a98aef": "2026-12-27T13:44:53+00:00",
