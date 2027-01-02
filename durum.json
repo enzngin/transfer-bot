@@ -6,19 +6,6 @@
 "gecmis": [
 {
 "adlar": [
-"anis",
-"feyenoord",
-"hadj",
-"moussa"
-],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Beşiktaş"
-],
-"zaman": "2026-12-31T09:25:23+00:00"
-},
-{
-"adlar": [
 "asensio",
 "ispanyollar",
 "saracoglu",
@@ -1808,6 +1795,17 @@
 "Fenerbahçe"
 ],
 "zaman": "2027-01-02T09:25:22+00:00"
+},
+{
+"adlar": [
+"demir",
+"fatihhan"
+],
+"kaynak": "Ajansspor",
+"takimlar": [
+"Kocaelispor"
+],
+"zaman": "2027-01-02T09:30:39+00:00"
 }
 ],
 "gorulen": {
@@ -3124,6 +3122,7 @@
 "f60899d4736150bf6dd0": "2026-12-27T13:14:43+00:00",
 "f6168366e0a163b69220": "2027-01-02T08:40:28+00:00",
 "f658e76cef1fee04859e": "2026-12-27T13:44:53+00:00",
+"f6cdecf46dbb1a7da954": "2027-01-02T09:30:39+00:00",
 "f71bb1b705a2b1564e6f": "2027-01-02T07:45:27+00:00",
 "f71f02089d042059b6a1": "2026-12-30T07:40:33+00:00",
 "f71f9b8dd3f579c73b71": "2026-12-27T13:44:53+00:00",
