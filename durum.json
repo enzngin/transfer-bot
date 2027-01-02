@@ -1,20 +1,11 @@
 {
 "ariza": {
 "Al Arabiya": 12,
+"But! Football Club": 1,
+"Fichajes.net": 1,
 "Record": 2
 },
 "gecmis": [
-{
-"adlar": [
-"meerdink",
-"mexx"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Fenerbahçe"
-],
-"zaman": "2026-12-31T11:10:32+00:00"
-},
 {
 "adlar": [
 "arda",
@@ -1790,6 +1781,17 @@
 "Galatasaray"
 ],
 "zaman": "2027-01-02T11:10:25+00:00"
+},
+{
+"adlar": [
+"arda",
+"unyay"
+],
+"kaynak": "Habertürk",
+"takimlar": [
+"Galatasaray"
+],
+"zaman": "2027-01-02T11:15:37+00:00"
 }
 ],
 "gorulen": {
@@ -3149,6 +3151,7 @@
 "fc7e0bd8498d83c1725d": "2026-12-28T06:35:29+00:00",
 "fc7f33d46b9f935bc2a8": "2026-12-27T13:14:43+00:00",
 "fcdd96062a9bcb2ffa6f": "2026-12-31T17:40:27+00:00",
+"fcff38f654523fc973e3": "2027-01-02T11:15:37+00:00",
 "fd06eddeae53911bf0c5": "2026-12-27T13:44:53+00:00",
 "fd50966734fc87583a10": "2026-12-27T13:44:53+00:00",
 "fd6950ac697fb90c5aa4": "2026-12-27T13:44:53+00:00",
