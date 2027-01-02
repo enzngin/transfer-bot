@@ -1,20 +1,10 @@
 {
 "ariza": {
 "Al Arabiya": 12,
+"Foot Mercato": 1,
 "Record": 2
 },
 "gecmis": [
-{
-"adlar": [
-"bursaspor",
-"takimina"
-],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Kocaelispor"
-],
-"zaman": "2026-12-31T10:10:32+00:00"
-},
 {
 "adlar": [
 "anderson",
