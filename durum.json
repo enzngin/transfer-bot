@@ -5,34 +5,6 @@
 },
 "gecmis": [
 {
-"adlar": [
-"bakir",
-"hasan",
-"mithat",
-"pala",
-"resmi",
-"yavuz"
-],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Alanyaspor",
-"Rizespor"
-],
-"zaman": "2026-12-31T12:35:37+00:00"
-},
-{
-"adlar": [
-"muriqi",
-"sozlesme",
-"vedat"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Fenerbahçe"
-],
-"zaman": "2026-12-31T12:35:37+00:00"
-},
-{
 "adlar": [],
 "kaynak": "Sky News Arabia",
 "takimlar": [
@@ -1794,6 +1766,17 @@
 "Fenerbahçe"
 ],
 "zaman": "2027-01-02T11:50:47+00:00"
+},
+{
+"adlar": [
+"mctominay"
+],
+"kaynak": "NTV Spor",
+"takimlar": [
+"Galatasaray",
+"Trabzonspor"
+],
+"zaman": "2027-01-02T12:40:27+00:00"
 }
 ],
 "gorulen": {
@@ -2823,6 +2806,7 @@
 "b8abd6e2aebe413d4f18": "2026-12-27T13:44:53+00:00",
 "b916822427f01b31ec9d": "2026-12-29T16:20:31+00:00",
 "b92d1d3ad06df7e9fe07": "2026-12-27T13:44:53+00:00",
+"b95da4ffe4b9c175cdf6": "2027-01-02T12:40:27+00:00",
 "b99195ac86c5342531a6": "2026-12-27T13:14:43+00:00",
 "b9dbd98b324aeeb3f72d": "2026-12-31T08:35:22+00:00",
 "b9dddb0984a56145e764": "2026-12-29T03:55:25+00:00",
