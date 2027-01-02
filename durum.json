@@ -1,32 +1,12 @@
 {
 "ariza": {
 "Al Arabiya": 12,
+"But! Football Club": 1,
+"Fichajes.net": 1,
+"Foot Mercato": 1,
 "Record": 2
 },
 "gecmis": [
-{
-"adlar": [
-"llorente"
-],
-"kaynak": "Habertürk",
-"takimlar": [
-"Galatasaray",
-"Fenerbahçe",
-"Beşiktaş"
-],
-"zaman": "2026-12-31T08:35:22+00:00"
-},
-{
-"adlar": [
-"inan",
-"selcuk"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Kocaelispor"
-],
-"zaman": "2026-12-31T08:35:22+00:00"
-},
 {
 "adlar": [
 "hadj",
@@ -1758,6 +1738,29 @@
 "Galatasaray"
 ],
 "zaman": "2027-01-02T08:35:20+00:00"
+},
+{
+"adlar": [
+"yildirim",
+"yuksek",
+"yuksel"
+],
+"kaynak": "Ajansspor",
+"takimlar": [
+"Samsunspor"
+],
+"zaman": "2027-01-02T08:40:28+00:00"
+},
+{
+"adlar": [
+"mohamed",
+"salah"
+],
+"kaynak": "Ajansspor",
+"takimlar": [
+"Trabzonspor"
+],
+"zaman": "2027-01-02T08:40:28+00:00"
 }
 ],
 "gorulen": {
@@ -2616,6 +2619,7 @@
 "9b1d7d6874781d24da39": "2027-01-02T05:25:21+00:00",
 "9b430d5b7a45e01c1b53": "2026-12-31T08:50:32+00:00",
 "9b528fe2b34675f88591": "2026-12-30T05:05:31+00:00",
+"9b7db88ec90f9598c478": "2027-01-02T08:40:28+00:00",
 "9b883be6a8522450f22c": "2026-12-27T13:44:53+00:00",
 "9bca92b81b3f39c66c16": "2026-12-31T17:25:22+00:00",
 "9be8934b3e6a0d332e01": "2026-12-27T13:44:53+00:00",
@@ -3063,6 +3067,7 @@
 "f5adf785f7b16b2196df": "2026-12-29T07:10:32+00:00",
 "f5edf93b968bfcafd2c8": "2026-12-27T13:44:53+00:00",
 "f60899d4736150bf6dd0": "2026-12-27T13:14:43+00:00",
+"f6168366e0a163b69220": "2027-01-02T08:40:28+00:00",
 "f658e76cef1fee04859e": "2026-12-27T13:44:53+00:00",
 "f71bb1b705a2b1564e6f": "2027-01-02T07:45:27+00:00",
 "f71f02089d042059b6a1": "2026-12-30T07:40:33+00:00",
