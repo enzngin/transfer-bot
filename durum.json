@@ -1,22 +1,11 @@
 {
 "ariza": {
 "Al Arabiya": 12,
+"But! Football Club": 1,
+"Fichajes.net": 1,
 "Record": 2
 },
 "gecmis": [
-{
-"adlar": [
-"anis",
-"feyenoord",
-"hadj",
-"moussa"
-],
-"kaynak": "Habertürk",
-"takimlar": [
-"Beşiktaş"
-],
-"zaman": "2026-12-31T07:00:59+00:00"
-},
 {
 "adlar": [
 "hadj",
@@ -1674,6 +1663,17 @@
 "Fenerbahçe"
 ],
 "zaman": "2027-01-02T07:00:46+00:00"
+},
+{
+"adlar": [
+"portakal",
+"santrfora"
+],
+"kaynak": "Habertürk",
+"takimlar": [
+"Fenerbahçe"
+],
+"zaman": "2027-01-02T07:05:39+00:00"
 }
 ],
 "gorulen": {
@@ -1802,6 +1802,7 @@
 "1d2a7821630ef3e84d14": "2026-12-27T13:44:53+00:00",
 "1d37fd424a2291b5c423": "2026-12-27T13:44:53+00:00",
 "1d3ff38de404b123cb5e": "2026-12-30T13:50:31+00:00",
+"1d723bfd8df677ec69b7": "2027-01-02T07:05:39+00:00",
 "1d944b5f45662d250dab": "2026-12-31T14:40:27+00:00",
 "1db6b8632d3af8c12261": "2026-12-27T13:44:53+00:00",
 "1dc2422c6181e033f58d": "2026-12-27T13:44:53+00:00",
