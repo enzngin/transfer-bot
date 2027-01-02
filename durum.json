@@ -1,20 +1,11 @@
 {
 "ariza": {
 "Al Arabiya": 12,
+"But! Football Club": 1,
+"Fichajes.net": 1,
 "Record": 2
 },
 "gecmis": [
-{
-"adlar": [
-"brezilyali",
-"kampa"
-],
-"kaynak": "NTV Spor",
-"takimlar": [
-"Samsunspor"
-],
-"zaman": "2026-12-31T11:50:37+00:00"
-},
 {
 "adlar": [
 "como",
@@ -1815,6 +1806,19 @@
 "Fenerbahçe"
 ],
 "zaman": "2027-01-02T11:30:38+00:00"
+},
+{
+"adlar": [
+"celta",
+"lukaku",
+"menajerinden",
+"vigo"
+],
+"kaynak": "Ajansspor",
+"takimlar": [
+"Fenerbahçe"
+],
+"zaman": "2027-01-02T11:50:47+00:00"
 }
 ],
 "gorulen": {
@@ -2028,6 +2032,7 @@
 "279c075cc7eb4993d0fb": "2026-12-29T17:25:44+00:00",
 "279e7a5bc43b5e261a97": "2027-01-01T16:15:29+00:00",
 "27b9d2a49c2f3d622351": "2026-12-27T13:44:53+00:00",
+"27e28a65b5d1da1d623c": "2027-01-02T11:50:47+00:00",
 "27fdfc4966d98434091c": "2027-01-01T10:35:21+00:00",
 "28006fd4383ffbe12005": "2026-12-27T13:44:53+00:00",
 "28239e6526257f8c4c31": "2026-12-27T13:44:53+00:00",
