@@ -1,34 +1,11 @@
 {
 "ariza": {
 "Al Arabiya": 12,
+"But! Football Club": 1,
+"Fichajes.net": 1,
 "Record": 2
 },
 "gecmis": [
-{
-"adlar": [
-"aradaki",
-"celta",
-"lukaku",
-"vigo"
-],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Fenerbahçe"
-],
-"zaman": "2026-12-31T08:01:05+00:00"
-},
-{
-"adlar": [
-"gaziantep",
-"icardi"
-],
-"kaynak": "Habertürk",
-"takimlar": [
-"Galatasaray",
-"Gaziantep FK"
-],
-"zaman": "2026-12-31T08:01:05+00:00"
-},
 {
 "adlar": [
 "balogun"
