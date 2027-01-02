@@ -1,18 +1,10 @@
 {
 "ariza": {
-"Ajansspor": 1,
+"Ajansspor": 2,
 "Al Arabiya": 12,
 "Record": 2
 },
 "gecmis": [
-{
-"adlar": [],
-"kaynak": "Ajansspor",
-"takimlar": [
-"Beşiktaş"
-],
-"zaman": "2026-12-31T06:00:52+00:00"
-},
 {
 "adlar": [
 "icardi",
